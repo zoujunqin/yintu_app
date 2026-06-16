@@ -21,3 +21,7 @@ ohos/build/
 .idea/
 .vscode/
 *.iml
+
+# MCP local config (contains secrets like FIGMA_API_KEY)
+# Use `.mcp.json.example` as the template; copy to `.mcp.json` locally.
+.mcp.json
