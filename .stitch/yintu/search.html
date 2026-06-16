@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Sonic Motion - Search</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-family: 'Material Symbols Outlined';
+            font-weight: normal;
+            font-style: normal;
+            font-size: 24px;
+            line-height: 1;
+            letter-spacing: normal;
+            text-transform: none;
+            display: inline-block;
+            white-space: nowrap;
+            word-wrap: normal;
+            direction: ltr;
+            -webkit-font-feature-settings: 'liga';
+            -webkit-font-smoothing: antialiased;
+        }
+        /* Custom Scrollbar for chips */
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "surface-container-high": "#e2e7ff",
+                      "primary-fixed-dim": "#b7c4ff",
+                      "error-container": "#ffdad6",
+                      "inverse-surface": "#283044",
+                      "on-tertiary-container": "#e8e0ff",
+                      "secondary-fixed": "#b7eaff",
+                      "on-secondary-container": "#005266",
+                      "on-secondary-fixed-variant": "#004e60",
+                      "outline": "#737688",
+                      "on-primary": "#ffffff",
+                      "on-secondary-fixed": "#001f28",
+                      "error": "#ba1a1a",
+                      "primary-container": "#0052ff",
+                      "tertiary-fixed": "#e6deff",
+                      "primary": "#003ec7",
+                      "on-primary-fixed-variant": "#0038b6",
+                      "deep-navy": "#020617",
+                      "surface-variant": "#dae2fd",
+                      "on-tertiary": "#ffffff",
+                      "surface-container-low": "#f2f3ff",
+                      "tertiary-fixed-dim": "#cbbeff",
+                      "on-tertiary-fixed-variant": "#4a2ea9",
+                      "surface-tint": "#004ced",
+                      "border-subtle": "#E2E8F0",
+                      "on-primary-container": "#dfe3ff",
+                      "on-surface-variant": "#434656",
+                      "surface": "#faf8ff",
+                      "on-error-container": "#93000a",
+                      "surface-container-lowest": "#ffffff",
+                      "secondary-fixed-dim": "#4cd6ff",
+                      "secondary-container": "#00ccf9",
+                      "inverse-on-surface": "#eef0ff",
+                      "inverse-primary": "#b7c4ff",
+                      "on-secondary": "#ffffff",
+                      "tertiary-container": "#6951ca",
+                      "surface-container": "#eaedff",
+                      "outline-variant": "#c3c5d9",
+                      "on-error": "#ffffff",
+                      "tertiary": "#5136b0",
+                      "surface-container-highest": "#dae2fd",
+                      "secondary": "#00677f",
+                      "on-background": "#131b2e",
+                      "background": "#faf8ff",
+                      "on-primary-fixed": "#001452",
+                      "surface-gray": "#F8FAFC",
+                      "ai-glow": "#7DD3FC",
+                      "primary-fixed": "#dde1ff",
+                      "surface-dim": "#d2d9f4",
+                      "on-tertiary-fixed": "#1d0061",
+                      "on-surface": "#131b2e",
+                      "surface-bright": "#faf8ff"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "margin-page": "clamp(1rem, 5vw, 3rem)",
+                      "gutter-mobile": "16px",
+                      "unit": "4px",
+                      "gutter-desktop": "24px",
+                      "stack-gap": "1.5rem",
+                      "container-max": "1280px"
+              },
+              "fontFamily": {
+                      "headline-lg-mobile": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "body-lg": [
+                              "Inter"
+                      ],
+                      "headline-lg": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "display-lg": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "body-md": [
+                              "Inter"
+                      ],
+                      "label-md": [
+                              "JetBrains Mono"
+                      ],
+                      "headline-md": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "label-sm": [
+                              "JetBrains Mono"
+                      ],
+                      "body-sm": [
+                              "Inter"
+                      ]
+              },
+              "fontSize": {
+                      "headline-lg-mobile": [
+                              "24px",
+                              {
+                                      "lineHeight": "32px",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "28px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "headline-lg": [
+                              "32px",
+                              {
+                                      "lineHeight": "40px",
+                                      "letterSpacing": "-0.01em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "display-lg": [
+                              "48px",
+                              {
+                                      "lineHeight": "56px",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "800"
+                              }
+                      ],
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "24px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "label-md": [
+                              "12px",
+                              {
+                                      "lineHeight": "16px",
+                                      "letterSpacing": "0.05em",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "headline-md": [
+                              "24px",
+                              {
+                                      "lineHeight": "32px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "label-sm": [
+                              "10px",
+                              {
+                                      "lineHeight": "14px",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "body-sm": [
+                              "14px",
+                              {
+                                      "lineHeight": "20px",
+                                      "fontWeight": "400"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background min-h-screen pb-24 md:pb-8 flex flex-col font-body-md selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopAppBar -->
+<header class="bg-surface dark:bg-on-background font-headline-md text-headline-md fixed top-0 w-full z-50 border-b border-outline-variant dark:border-on-surface-variant flex items-center justify-between px-4 h-16 w-full max-w-container-max mx-auto transition-colors duration-200 ease-in-out">
+<button class="text-primary dark:text-primary-fixed-dim hover:bg-surface-container-low dark:hover:bg-surface-variant/10 p-2 rounded-full flex items-center justify-center transition-colors">
+<span class="material-symbols-outlined" data-icon="arrow_back">arrow_back</span>
+</button>
+<div class="flex-1 mx-4 relative">
+<input class="w-full bg-surface-container-low border border-border-subtle rounded-full py-2 px-4 pl-10 focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary font-body-sm text-body-sm transition-all duration-200" placeholder="Search Sonic Motion" type="text"/>
+<span class="material-symbols-outlined absolute left-3 top-1/2 transform -translate-y-1/2 text-on-surface-variant text-[20px]" data-icon="search">search</span>
+</div>
+<button class="text-primary dark:text-primary-fixed-dim hover:bg-surface-container-low dark:hover:bg-surface-variant/10 p-2 rounded-full flex items-center justify-center transition-colors">
+<span class="material-symbols-outlined" data-icon="tune">tune</span>
+</button>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-1 w-full max-w-[640px] mx-auto mt-20 px-gutter-mobile md:px-0">
+<!-- Recent Searches -->
+<section class="mb-8">
+<div class="flex justify-between items-center mb-4">
+<h2 class="font-headline-md text-headline-md text-on-background">Recent Searches</h2>
+<button class="text-on-surface-variant hover:text-primary transition-colors flex items-center">
+<span class="material-symbols-outlined text-[20px]" data-icon="delete">delete</span>
+</button>
+</div>
+<div class="flex overflow-x-auto hide-scrollbar gap-2 pb-2">
+<button class="flex-shrink-0 bg-primary-container/10 text-primary-fixed-dim hover:bg-primary-container/20 px-4 py-2 rounded-full font-label-md text-label-md transition-colors border border-primary-container/20">
+                    Cyberpunk
+                </button>
+<button class="flex-shrink-0 bg-primary-container/10 text-primary-fixed-dim hover:bg-primary-container/20 px-4 py-2 rounded-full font-label-md text-label-md transition-colors border border-primary-container/20">
+                    8-bit remix
+                </button>
+<button class="flex-shrink-0 bg-primary-container/10 text-primary-fixed-dim hover:bg-primary-container/20 px-4 py-2 rounded-full font-label-md text-label-md transition-colors border border-primary-container/20">
+                    Cat memes
+                </button>
+<button class="flex-shrink-0 bg-primary-container/10 text-primary-fixed-dim hover:bg-primary-container/20 px-4 py-2 rounded-full font-label-md text-label-md transition-colors border border-primary-container/20">
+                    Synthwave
+                </button>
+</div>
+</section>
+<!-- Trending Now -->
+<section class="mb-8 bg-surface-gray rounded-xl p-4 border border-border-subtle shadow-sm">
+<h2 class="font-headline-md text-headline-md text-on-background mb-4 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary" data-icon="trending_up">trending_up</span>
+                Trending Now
+            </h2>
+<ul class="flex flex-col gap-3">
+<li class="flex items-center gap-3 group cursor-pointer p-2 hover:bg-surface rounded-lg transition-colors border border-transparent hover:border-border-subtle">
+<span class="font-headline-md text-headline-md text-outline w-6 text-center">1</span>
+<div class="flex-1">
+<p class="font-body-md text-body-md font-medium group-hover:text-primary transition-colors">#SummerVibes</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">245k posts</p>
+</div>
+<span class="material-symbols-outlined text-secondary text-[20px]" data-icon="arrow_upward">arrow_upward</span>
+</li>
+<li class="flex items-center gap-3 group cursor-pointer p-2 hover:bg-surface rounded-lg transition-colors border border-transparent hover:border-border-subtle">
+<span class="font-headline-md text-headline-md text-outline w-6 text-center">2</span>
+<div class="flex-1">
+<p class="font-body-md text-body-md font-medium group-hover:text-primary transition-colors">Neon Nights</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">182k posts</p>
+</div>
+<span class="material-symbols-outlined text-secondary text-[20px]" data-icon="arrow_upward">arrow_upward</span>
+</li>
+<li class="flex items-center gap-3 group cursor-pointer p-2 hover:bg-surface rounded-lg transition-colors border border-transparent hover:border-border-subtle">
+<span class="font-headline-md text-headline-md text-outline w-6 text-center">3</span>
+<div class="flex-1">
+<p class="font-body-md text-body-md font-medium group-hover:text-primary transition-colors">Lo-fi Beats</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">150k posts</p>
+</div>
+<span class="material-symbols-outlined text-outline text-[20px]" data-icon="remove">remove</span>
+</li>
+</ul>
+</section>
+<!-- Categories -->
+<section class="mb-8">
+<h2 class="font-headline-md text-headline-md text-on-background mb-4">Categories</h2>
+<div class="grid grid-cols-2 gap-4">
+<div class="relative h-32 rounded-xl overflow-hidden group cursor-pointer shadow-sm hover:shadow-md transition-shadow">
+<img alt="Electronic Music Category" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A vibrant, modern electronic music studio setup bathed in neon blue and purple lights. High-contrast minimalist aesthetic. Sleek synthesizers and glowing interfaces reflecting off pristine white surfaces. Professional, high-energy atmosphere fitting for a creative digital social platform." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAMMj5oPxpo9CzG6fPTqR-dUeBcBC3pGS8vYAoWpTGSzr4TgyQD1XgbSilS5_v1fMqSlLhx5jqrj2v26O7XTaWkfXHE--nNU17ZXaq8IveDl1jpMBxF5Rg-PMgup_YqlBoR_9-s_mmH--9VvTVHdAYKibss7iLAHUyUlQ5xLE4CDY5VL6DTtjeKVtu7FKPnvMcMIHFUI1rt_QsHRDz0n-ybo7wi2Iw14F7ojhXUhs1cz7uuh7rakox-zC7GV4lKJL_uk7EfAUg9Kns"/>
+<div class="absolute inset-0 bg-gradient-to-t from-deep-navy/80 to-transparent flex items-end p-4">
+<span class="font-headline-md text-headline-md text-on-primary">Electronic</span>
+</div>
+</div>
+<div class="relative h-32 rounded-xl overflow-hidden group cursor-pointer shadow-sm hover:shadow-md transition-shadow">
+<img alt="Acoustic Music Category" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A beautifully crafted acoustic guitar resting on a minimalist white stool in a brightly lit, spacious room. Soft, natural sunlight streams through a large window, creating gentle ambient shadows. Warm, inviting atmosphere contrasting with a clean, modern corporate-social aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDfeNodtY__7a9dItsuWJQ6XUL2bAtPMzrOTlxUHTdeIhGukZ2czsKQIOLErvpx4lgEMep2BWlYM0jbYdhhJ--XWIMTxqSEqUk1ktlcjVyRQeUP4azgZv_6e3eje8wUNskDZqNy3MxRf_xAwJN83YSQSDm_DULsu9gTpu2cKVXrN1KAys7y5TNiUIQLKLqgcYSJiKE8QtoHxwPzNPFB1f0soEwxG1plEiNUKi0OjsD9UolB24yOZKrN-enN9Hnn20HIiqleWeit1bA"/>
+<div class="absolute inset-0 bg-gradient-to-t from-deep-navy/80 to-transparent flex items-end p-4">
+<span class="font-headline-md text-headline-md text-on-primary">Acoustic</span>
+</div>
+</div>
+<div class="relative h-32 rounded-xl overflow-hidden group cursor-pointer shadow-sm hover:shadow-md transition-shadow">
+<img alt="Cinematic Music Category" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A dramatic, moody cinematic scene featuring a vintage film camera on a tripod, silhouetted against a cool, electric blue light. High-contrast minimalist foundation with subtle motion blur effects. The setting implies high-end creative production within a polished, professional environment." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD5rXrsMNcYzq1Pwhb55hp8T3CFlS0UGnnCJYXUx4qV-bnZmZQGTvJ6E9lbdI5uSHmspEb2KF5IYI8yJMSBEdj-1vN0Nw_HuST38bM-mdaMZLynp8qjyzowPcAYUDDOEraCELQPHklMM6VIRRGVHEsJkJjTvxh3WOtza1NwAHEYO491z4kKLj9GJax9b_rsog3aYxBd6GGyws_iRAhDXR6rpVHcvqd0HpxCyGEsVUJHoVEM3bSFLBwY-VxPi5Z01JkAqZ4p4EqtiDM"/>
+<div class="absolute inset-0 bg-gradient-to-t from-deep-navy/80 to-transparent flex items-end p-4">
+<span class="font-headline-md text-headline-md text-on-primary">Cinematic</span>
+</div>
+</div>
+<div class="relative h-32 rounded-xl overflow-hidden group cursor-pointer shadow-sm hover:shadow-md transition-shadow">
+<img alt="Gaming Music Category" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A sleek, futuristic gaming controller resting on a pristine, glowing surface. The scene is illuminated by striking primary blue accents and ambient cyan glows, suggesting advanced AI processing. A clean, spacious composition that evokes dynamic energy and technical precision." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAF7jPp1dMUbuT92nY2TQmsrcl27zHXawPYoucs2yIo243U8VOzp5xQDq-y4ff6uHdj8W16czaIIrCIwKpEf_k-25NBCa2i29qBddOKheAu0o4oZqhvIgh10XhWiYkDsiN7iCPhGy661boeE-oR6Drp0y4Wd1m9Ed8i2ObCxEZbijdCu2P0BbIZnICJGgutaON9QKQz60w37PJM_bujZyjBwnawnMkCKr8b3miPG4yZsO2rm7K2V2enGNeBjtBayqIa0aVWvGvedxM"/>
+<div class="absolute inset-0 bg-gradient-to-t from-deep-navy/80 to-transparent flex items-end p-4">
+<span class="font-headline-md text-headline-md text-on-primary">Gaming</span>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="md:hidden bg-surface dark:bg-on-background font-label-sm text-label-sm fixed bottom-0 w-full z-50 rounded-t-xl border-t border-outline-variant dark:border-on-surface-variant shadow-md flex justify-around items-center h-20 px-2 pb-safe">
+<button class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant px-5 py-1 hover:text-primary dark:hover:text-primary-fixed-dim active:scale-95 transition-transform duration-150">
+<span class="material-symbols-outlined mb-1" data-icon="home">home</span>
+<span>Feed</span>
+</button>
+<button class="flex flex-col items-center justify-center bg-primary-container text-on-primary-container dark:bg-primary dark:text-on-primary rounded-2xl px-5 py-1 hover:text-primary dark:hover:text-primary-fixed-dim active:scale-95 transition-transform duration-150">
+<span class="material-symbols-outlined mb-1" data-icon="search" data-weight="fill" style="font-variation-settings: 'FILL' 1;">search</span>
+<span>Search</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant px-5 py-1 hover:text-primary dark:hover:text-primary-fixed-dim active:scale-95 transition-transform duration-150">
+<span class="material-symbols-outlined mb-1" data-icon="add_circle">add_circle</span>
+<span>Create</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant px-5 py-1 hover:text-primary dark:hover:text-primary-fixed-dim active:scale-95 transition-transform duration-150">
+<span class="material-symbols-outlined mb-1" data-icon="person">person</span>
+<span>Profile</span>
+</button>
+</nav>
+</body></html>

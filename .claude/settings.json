@@ -1,0 +1,101 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "permissions": {
+    "allow": [
+      "Read(**/*.dart)",
+      "Read(**/*.yaml)",
+      "Read(**/*.md)",
+      "Read(**/*.json)",
+      "Read(lib/**)",
+      "Read(test/**)",
+      "Read(assets/**)",
+      "Read(pubspec.yaml)",
+      "Read(analysis_options.yaml)",
+      "Glob(lib/**)",
+      "Glob(test/**)",
+      "Grep(lib/**)",
+      "Grep(test/**)",
+      "Grep(pubspec.yaml)",
+      "Bash(flutter analyze*)",
+      "Bash(flutter test*)",
+      "Bash(flutter pub*)",
+      "Bash(flutter format*)",
+      "Bash(flutter run*)",
+      "Bash(dart analyze*)",
+      "Bash(dart test*)",
+      "Bash(dart format*)",
+      "Bash(dart run build_runner*)",
+      "Bash(dart run flutter_gen-l10n*)",
+      "Bash(flutter gen-l10n*)",
+      "Bash(fvm flutter*)",
+      "Bash(fvm dart*)",
+      "Bash(cat*)",
+      "Bash(ls*)",
+      "Bash(mkdir*)",
+      "Bash(cp*)",
+      "Bash(mv*)",
+      "Bash(wc*)",
+      "Bash(grep*)",
+      "Bash(find*)",
+      "Bash(rm .stitch/**)",
+      "Bash(rm -f lib/**/*.g.dart)",
+      "Bash(rm -rf .dart_tool/**)"
+    ],
+    "deny": [
+      "Read(lib/**/*.g.dart)",
+      "Read(lib/**/*.freezed.dart)",
+      "Read(lib/**/*.gr.dart)",
+      "Edit(lib/**/*.g.dart)",
+      "Edit(lib/**/*.freezed.dart)",
+      "Edit(lib/**/*.gr.dart)",
+      "Write(lib/**/*.g.dart)",
+      "Write(lib/**/*.freezed.dart)",
+      "Write(lib/**/*.gr.dart)",
+      "Read(**/.env)",
+      "Read(**/.env.*)",
+      "Read(**/secrets/**)",
+      "Read(**/*secret*.*)",
+      "Read(**/api_keys/**)",
+      "Bash(rm -rf*)",
+      "Bash(rm -rf /)",
+      "Bash(rm -rf ~)",
+      "Bash(rm -rf .)",
+      "Bash(sudo*)",
+      "Bash(chmod 777*)",
+      "Bash(curl*)",
+      "Bash(wget*)"
+    ]
+  },
+  "enableAllProjectMcpServers": false,
+  "env": {
+    "HTTP_PROXY": "http://127.0.0.1:19828",
+    "HTTPS_PROXY": "http://127.0.0.1:19828",
+    "NO_PROXY": "localhost,127.0.0.1,*.local"
+  },
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "startup",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo '🚀 Flutter 项目会话启动。规则已加载：CLAUDE.md + .claude/rules/*.md。修改 .g.dart / .freezed.dart / .gr.dart 需重新跑 dart run build_runner build --delete-conflicting-outputs。'"
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "Edit|Write",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "if echo \"$CLAUDE_TOOL_INPUT\" | grep -qE 'lib/.*\\.dart$'; then echo '💡 修改了 Dart 文件。提醒：跑 dart format + flutter analyze + flutter test'; fi"
+          }
+        ]
+      }
+    ]
+  },
+  "cleanupPeriodDays": 30,
+  "includeCoAuthoredBy": false
+}

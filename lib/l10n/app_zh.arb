@@ -1,0 +1,187 @@
+{
+  "@@locale": "zh",
+  "appName": "音图",
+  "login": "登录",
+  "loginTitle": "欢迎来到音图",
+  "loginSubtitle": "探索声音与视觉的奇妙交织。",
+  "phoneNumber": "手机号",
+  "phoneHint": "请输入手机号",
+  "verificationCode": "验证码",
+  "codeHint": "请输入验证码",
+  "getCode": "获取验证码",
+  "orLoginWith": "或使用以下方式登录",
+  "wechat": "微信",
+  "home": "首页",
+  "explore": "发现",
+  "inbox": "消息",
+  "me": "我的",
+  "follow": "关注",
+  "following": "关注中",
+  "fans": "粉丝",
+  "likes": "赞过",
+  "find": "发现",
+  "nanjing": "南京",
+  "recentUpdate": "最近更新",
+  "seeAll": "查看全部",
+  "allFollows": "全部关注",
+  "activity": "最新动态",
+  "notes": "笔记",
+  "collections": "收藏",
+  "liked": "赞过",
+  "editProfile": "编辑个人资料",
+  "settings": "设置",
+  "save": "保存",
+  "cancel": "取消",
+  "search": "搜索",
+  "searchHint": "搜索",
+  "hotSearch": "热门搜索",
+  "searchHistory": "搜索历史",
+  "recentSearches": "最近搜索",
+  "trendingNow": "热门趋势",
+  "categories": "分类",
+  "catElectronic": "电子",
+  "catAcoustic": "原声",
+  "catCinematic": "电影",
+  "catGaming": "游戏",
+  "delete": "删除",
+  "personalInfo": "编辑资料",
+  "changePhoto": "更换头像",
+  "username": "姓名",
+  "userId": "ID",
+  "gender": "性别",
+  "birthday": "生日",
+  "region": "地区",
+  "bio": "个人简介",
+  "ipLocation": "IP 属地",
+  "accountSecurity": "帐户与安全",
+  "accountInfo": "帐户信息",
+  "securityCenter": "安全中心",
+  "notifications": "通知",
+  "pushNotifications": "推送通知",
+  "emailSubscriptions": "邮件订阅",
+  "privacy": "隐私",
+  "privacySettings": "隐私设置",
+  "blockedAccounts": "已屏蔽帐户",
+  "general": "通用",
+  "language": "语言",
+  "clearCache": "清除缓存",
+  "about": "关于",
+  "aboutUs": "关于我们",
+  "termsOfService": "服务条款",
+  "logOut": "退出登录",
+  "userAgreement": "用户协议",
+  "privacyPolicy": "隐私政策",
+  "bindPhone": "绑定手机",
+  "bindPhoneTitle": "绑定您的手机号",
+  "bindPhoneDescription": "为了您的账户安全，请验证您的手机号。",
+  "countryCode": "+86",
+  "phoneBindHint": "请输入手机号",
+  "codeBindHint": "请输入验证码",
+  "sendCode": "获取验证码",
+  "confirmBind": "确认绑定",
+  "bindAgreementPrefix": "绑定即表示您同意 ",
+  "bindAgreementSuffix": "",
+  "bindPhoneSubtitle": "请输入您的手机号以继续。",
+  "bind": "绑定",
+  "close": "关闭",
+  "design": "设计",
+  "interiorDesigner": "极简室内设计师，咖啡爱好者。",
+  "routeNotFound": "路由未找到",
+  "routeNotFoundDesc": "所请求的页面不存在。",
+  "typeMessage": "输入消息...",
+  "alexTyping": "Alex 正在输入...",
+  "isTyping": "{name} 正在输入...",
+  "@isTyping": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "create": "发布",
+  "post": "发布",
+  "verified": "已认证",
+  "today": "今天",
+  "yesterday": "昨天",
+  "justNow": "刚刚",
+  "minutesAgo": "{minutes} 分钟前",
+  "@minutesAgo": {
+    "placeholders": {
+      "minutes": {}
+    }
+  },
+  "hoursAgo": "{hours} 小时前",
+  "@hoursAgo": {
+    "placeholders": {
+      "hours": {}
+    }
+  },
+  "daysAgo": "{days} 天前",
+  "@daysAgo": {
+    "placeholders": {
+      "days": {}
+    }
+  },
+  "weeksAgo": "{weeks} 周前",
+  "@weeksAgo": {
+    "placeholders": {
+      "weeks": {}
+    }
+  },
+  "searches": "{count} 搜索",
+  "@searches": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "posts": "{count} 条帖子",
+  "@posts": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "statFollowing": "关注",
+  "statFollowers": "粉丝",
+  "statLikes": "赞和收藏",
+  "tagDesign": "设计",
+  "tagFemale": "女",
+  "tagAge": "28",
+  "editProfileSettings": "编辑个人资料",
+  "english": "English",
+  "chinese": "中文",
+  "appBrand": "音图",
+  "recommendedFuzhou": "推荐福州",
+  "recommended": "推荐",
+  "subscriptions": "关注",
+  "oneTapLogin": "{phone} 一键登录",
+  "@oneTapLogin": {
+    "placeholders": {
+      "phone": {}
+    }
+  },
+  "oneTapAgreement": "我已阅读并同意 {userAgreement} 和 {privacyPolicy}，未注册绑定的手机号验证后将自动注册。",
+  "@oneTapAgreement": {
+    "placeholders": {
+      "userAgreement": {},
+      "privacyPolicy": {}
+    }
+  },
+  "likesCount": "{count}",
+  "@likesCount": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "commentsCount": "{count}",
+  "@commentsCount": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "share": "分享",
+  "createNow": "立即创作",
+  "createPost": "创作",
+  "tagFunny": "搞笑",
+  "tagTrending": "热门",
+  "tagCyberpunk": "赛博朋克",
+  "originalSound": "原声",
+  "loginSubtitleYintu": "探索声音与视觉的奇妙交织"
+}

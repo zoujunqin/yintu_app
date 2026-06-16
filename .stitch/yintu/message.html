@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/>
+<title>Messages - Sonic Motion</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-primary-fixed-variant": "#0038b6",
+                        "ai-glow": "#7DD3FC",
+                        "surface-container-highest": "#dae2fd",
+                        "on-tertiary-fixed": "#1d0061",
+                        "surface": "#faf8ff",
+                        "border-subtle": "#E2E8F0",
+                        "primary-fixed-dim": "#b7c4ff",
+                        "on-tertiary": "#ffffff",
+                        "secondary": "#00677f",
+                        "on-surface": "#131b2e",
+                        "on-secondary": "#ffffff",
+                        "tertiary-container": "#6951ca",
+                        "on-primary": "#ffffff",
+                        "primary-container": "#0052ff",
+                        "surface-container-lowest": "#ffffff",
+                        "primary-fixed": "#dde1ff",
+                        "on-tertiary-container": "#e8e0ff",
+                        "on-secondary-fixed-variant": "#004e60",
+                        "surface-variant": "#dae2fd",
+                        "inverse-surface": "#283044",
+                        "inverse-primary": "#b7c4ff",
+                        "inverse-on-surface": "#eef0ff",
+                        "tertiary": "#5136b0",
+                        "surface-container-high": "#e2e7ff",
+                        "background": "#faf8ff",
+                        "tertiary-fixed-dim": "#cbbeff",
+                        "on-primary-fixed": "#001452",
+                        "error": "#ba1a1a",
+                        "surface-tint": "#004ced",
+                        "on-tertiary-fixed-variant": "#4a2ea9",
+                        "secondary-fixed-dim": "#4cd6ff",
+                        "error-container": "#ffdad6",
+                        "surface-bright": "#faf8ff",
+                        "secondary-container": "#00ccf9",
+                        "on-primary-container": "#dfe3ff",
+                        "on-error": "#ffffff",
+                        "surface-dim": "#d2d9f4",
+                        "primary": "#003ec7",
+                        "on-surface-variant": "#434656",
+                        "on-secondary-fixed": "#001f28",
+                        "on-secondary-container": "#005266",
+                        "tertiary-fixed": "#e6deff",
+                        "deep-navy": "#020617",
+                        "surface-container": "#eaedff",
+                        "surface-container-low": "#f2f3ff",
+                        "surface-gray": "#F8FAFC",
+                        "outline-variant": "#c3c5d9",
+                        "secondary-fixed": "#b7eaff",
+                        "outline": "#737688",
+                        "on-error-container": "#93000a",
+                        "on-background": "#131b2e"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "gutter-desktop": "24px",
+                        "unit": "4px",
+                        "container-max": "1280px",
+                        "stack-gap": "1.5rem",
+                        "margin-page": "clamp(1rem, 5vw, 3rem)",
+                        "gutter-mobile": "16px"
+                    },
+                    "fontFamily": {
+                        "label-md": ["JetBrains Mono"],
+                        "headline-md": ["Plus Jakarta Sans"],
+                        "display-lg": ["Plus Jakarta Sans"],
+                        "body-sm": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "label-sm": ["JetBrains Mono"],
+                        "body-md": ["Inter"],
+                        "headline-lg-mobile": ["Plus Jakarta Sans"],
+                        "headline-lg": ["Plus Jakarta Sans"]
+                    },
+                    "fontSize": {
+                        "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "500" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "800" }],
+                        "body-sm": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "label-sm": ["10px", { "lineHeight": "14px", "fontWeight": "500" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "headline-lg-mobile": ["24px", { "lineHeight": "32px", "fontWeight": "700" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .pb-safe { padding-bottom: env(safe-area-inset-bottom); }
+        .pt-safe { padding-top: env(safe-area-inset-top); }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .icon-filled {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background min-h-screen flex flex-col pt-safe">
+<!-- TopAppBar -->
+<header class="bg-surface dark:bg-surface-dim w-full sticky top-0 z-50 border-b border-border-subtle dark:border-outline-variant flat no shadows flex justify-between items-center px-gutter-mobile h-16">
+<button aria-label="Search" class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-surface-container dark:hover:bg-surface-container-highest transition-colors active:scale-95 duration-150 text-on-surface-variant dark:text-outline">
+<span class="material-symbols-outlined">search</span>
+</button>
+<h1 class="font-headline-md text-headline-md text-primary dark:text-ai-glow font-bold">Sonic Motion</h1>
+<button aria-label="Settings" class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-surface-container dark:hover:bg-surface-container-highest transition-colors active:scale-95 duration-150 text-on-surface-variant dark:text-outline">
+<span class="material-symbols-outlined">settings</span>
+</button>
+</header>
+<!-- Main Content -->
+<main class="flex-grow w-full max-w-2xl mx-auto px-gutter-mobile pt-4 pb-28">
+<!-- Segmented Control -->
+<div class="bg-surface-container-low rounded-xl p-1 flex mb-6">
+<button class="flex-1 py-2 px-4 rounded-lg bg-surface shadow-sm text-primary font-label-md text-label-md transition-all duration-200">
+                Messages
+            </button>
+<button class="flex-1 py-2 px-4 rounded-lg text-on-surface-variant font-label-md text-label-md hover:bg-surface-container transition-all duration-200">
+                Notifications
+            </button>
+</div>
+<!-- Messages List -->
+<div class="space-y-4">
+<!-- Message Item 1 (Unread, Audio) -->
+<a class="flex items-center gap-4 p-3 rounded-xl hover:bg-surface-container-low transition-colors group" href="#">
+<div class="relative flex-shrink-0">
+<img alt="User profile picture" class="w-14 h-14 rounded-full object-cover border-2 border-surface group-hover:border-surface-container-low transition-colors" data-alt="A close-up portrait of a vibrant young woman with expressive eyes and modern styled hair, set against a bright, abstract neon-infused studio background. The lighting is dynamic, highlighting her features with a soft, clean glow that perfectly matches the Sonic Motion app's energetic and creative visual style. Shot in high resolution with shallow depth of field." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCk7--w1bMy7s0qpCvfKsaoU8jardt5BE_WTY3Z7AEjDD1IH92BqxTCPegJOWH_HBTm2QT2Y8hBR_970L4hJJ9craAfWq51cyw0DFqrMJZrYm2i2cgpSagdPkqBreB0bRwWd-gHDxO_za_4fOI_eUu3Iy9emEmZVF7jpc1X-TWMC2j6msIvvG7RMMLJrK_ywNnKjyMxx-ggp2KhEudiZeygCCGKPkTp5YlWFtu0Pb7aMYtZnusvZJWkJ0B-ifQxHrAnrUCbuXXLSgU"/>
+<div class="absolute bottom-0 right-0 w-4 h-4 bg-primary rounded-full border-2 border-surface"></div>
+</div>
+<div class="flex-grow min-w-0">
+<div class="flex justify-between items-baseline mb-1">
+<h3 class="font-body-md text-body-md font-semibold text-on-surface truncate">@beat_master</h3>
+<span class="font-label-sm text-label-sm text-primary flex-shrink-0 ml-2">2m</span>
+</div>
+<div class="flex items-center gap-1.5 font-body-sm text-body-sm text-on-surface">
+<span class="material-symbols-outlined text-[16px] text-secondary icon-filled">graphic_eq</span>
+<span class="truncate font-semibold">Sent a sound mix</span>
+</div>
+</div>
+<div class="flex-shrink-0 w-6 h-6 bg-primary-container text-on-primary-container rounded-full flex items-center justify-center font-label-sm text-label-sm font-bold">
+                    2
+                </div>
+</a>
+<!-- Message Item 2 (Read, GIF) -->
+<a class="flex items-center gap-4 p-3 rounded-xl hover:bg-surface-container-low transition-colors group opacity-80 hover:opacity-100" href="#">
+<div class="relative flex-shrink-0">
+<img alt="User profile picture" class="w-14 h-14 rounded-full object-cover" data-alt="A professional studio portrait of a modern young man with styled facial hair, wearing casual streetwear. The background is a clean, bright, light-mode friendly gradient of soft whites and cool grays. The lighting is even and cinematic, conveying a sense of relaxed confidence and creative energy suitable for a modern social media platform." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAITIcbXkJozoIGrSd5YD6WX90AeX-HgwmGxYUi1ELZj9A_f66lgbB_jjUwJQd1J0vfcy62rnK_YU30y7um9Cjt-QBxFnI0GuIKp6MZOp4WLcgIbuA_6BE5aCPGhax-pUFfJzn9BklXE1kFvKjvQI0oqgpPn4Equhe0fo9AeIHyYZmY5BXvi1y_PHJ17y1KnwReBUIfjdqS2tp10_wDPhq02VSux5JIiqO27Gfg0QSVQZRrJ2_f1XJSuD9b3kOOL2Oh20PFluLnSG0"/>
+</div>
+<div class="flex-grow min-w-0">
+<div class="flex justify-between items-baseline mb-1">
+<h3 class="font-body-md text-body-md text-on-surface truncate">@vibe_queen</h3>
+<span class="font-label-sm text-label-sm text-on-surface-variant flex-shrink-0 ml-2">1h</span>
+</div>
+<div class="flex items-center gap-1.5 font-body-sm text-body-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-[16px]">gif_box</span>
+<span class="truncate">Shared a trending visual</span>
+</div>
+</div>
+</a>
+<!-- Message Item 3 (Read, Text) -->
+<a class="flex items-center gap-4 p-3 rounded-xl hover:bg-surface-container-low transition-colors group opacity-80 hover:opacity-100" href="#">
+<div class="relative flex-shrink-0">
+<div class="w-14 h-14 rounded-full bg-tertiary-container text-on-tertiary-container flex items-center justify-center font-headline-md text-headline-md font-bold">
+                        S
+                    </div>
+</div>
+<div class="flex-grow min-w-0">
+<div class="flex justify-between items-baseline mb-1">
+<h3 class="font-body-md text-body-md text-on-surface truncate">@synth_wave</h3>
+<span class="font-label-sm text-label-sm text-on-surface-variant flex-shrink-0 ml-2">5h</span>
+</div>
+<div class="flex items-center gap-1.5 font-body-sm text-body-sm text-on-surface-variant">
+<span class="truncate">That last drop was insane 🔥</span>
+</div>
+</div>
+</a>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="bg-surface dark:bg-surface-dim fixed bottom-0 w-full z-50 border-t border-border-subtle dark:border-outline-variant shadow-lg flex justify-around items-center h-20 px-2 pb-safe md:hidden">
+<button class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline px-3 py-1.5 hover:text-primary dark:hover:text-ai-glow active:scale-90 transition-transform duration-200">
+<span class="material-symbols-outlined mb-1">home</span>
+<span class="font-label-sm text-label-sm">Home</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline px-3 py-1.5 hover:text-primary dark:hover:text-ai-glow active:scale-90 transition-transform duration-200">
+<span class="material-symbols-outlined mb-1">subscriptions</span>
+<span class="font-label-sm text-label-sm">Following</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline px-3 py-1.5 hover:text-primary dark:hover:text-ai-glow active:scale-90 transition-transform duration-200">
+<span class="material-symbols-outlined mb-1 text-primary text-3xl">add_circle</span>
+</button>
+<button class="flex flex-col items-center justify-center bg-primary-container dark:bg-on-primary-fixed-variant text-on-primary-container dark:text-on-primary rounded-xl px-3 py-1.5 active:scale-90 transition-transform duration-200">
+<span class="material-symbols-outlined mb-1 icon-filled">chat_bubble</span>
+<span class="font-label-sm text-label-sm font-bold">Messages</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline px-3 py-1.5 hover:text-primary dark:hover:text-ai-glow active:scale-90 transition-transform duration-200">
+<span class="material-symbols-outlined mb-1">person</span>
+<span class="font-label-sm text-label-sm">Profile</span>
+</button>
+</nav>
+</body></html>

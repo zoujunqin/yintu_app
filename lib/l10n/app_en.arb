@@ -1,0 +1,187 @@
+{
+  "@@locale": "en",
+  "appName": "Yintu",
+  "login": "Login",
+  "loginTitle": "Welcome to Yintu",
+  "loginSubtitle": "Discover the magical weave of sound and vision.",
+  "phoneNumber": "Phone Number",
+  "phoneHint": "Enter phone number",
+  "verificationCode": "Verification Code",
+  "codeHint": "Enter code",
+  "getCode": "Get Code",
+  "orLoginWith": "Or sign in with",
+  "wechat": "WeChat",
+  "home": "Home",
+  "explore": "Explore",
+  "inbox": "Inbox",
+  "me": "Me",
+  "follow": "Follow",
+  "following": "Following",
+  "fans": "Fans",
+  "likes": "Likes",
+  "find": "Discover",
+  "nanjing": "Nanjing",
+  "recentUpdate": "Recent Updates",
+  "seeAll": "See all",
+  "allFollows": "All Follows",
+  "activity": "Recent Activity",
+  "notes": "Notes",
+  "collections": "Collections",
+  "liked": "Liked",
+  "editProfile": "Edit Profile",
+  "settings": "Settings",
+  "save": "Save",
+  "cancel": "Cancel",
+  "search": "Search",
+  "searchHint": "Search",
+  "hotSearch": "Hot Searches",
+  "searchHistory": "Search History",
+  "recentSearches": "Recent Searches",
+  "trendingNow": "Trending Now",
+  "categories": "Categories",
+  "catElectronic": "Electronic",
+  "catAcoustic": "Acoustic",
+  "catCinematic": "Cinematic",
+  "catGaming": "Gaming",
+  "delete": "Delete",
+  "personalInfo": "Edit Profile",
+  "changePhoto": "Change Photo",
+  "username": "Name",
+  "userId": "ID",
+  "gender": "Gender",
+  "birthday": "Birthday",
+  "region": "Region",
+  "bio": "Bio",
+  "ipLocation": "IP Location",
+  "accountSecurity": "ACCOUNT & SECURITY",
+  "accountInfo": "Account Information",
+  "securityCenter": "Security Center",
+  "notifications": "NOTIFICATIONS",
+  "pushNotifications": "Push Notifications",
+  "emailSubscriptions": "Email Subscriptions",
+  "privacy": "PRIVACY",
+  "privacySettings": "Privacy Settings",
+  "blockedAccounts": "Blocked Accounts",
+  "general": "GENERAL",
+  "language": "Language",
+  "clearCache": "Clear Cache",
+  "about": "ABOUT",
+  "aboutUs": "About Us",
+  "termsOfService": "Terms of Service",
+  "logOut": "Log Out",
+  "userAgreement": "User Agreement",
+  "privacyPolicy": "Privacy Policy",
+  "bindPhone": "Bind Phone",
+  "bindPhoneTitle": "Bind Your Phone Number",
+  "bindPhoneDescription": "For your account security, please verify your mobile.",
+  "countryCode": "+86",
+  "phoneBindHint": "Enter phone number",
+  "codeBindHint": "Enter code",
+  "sendCode": "Send Code",
+  "confirmBind": "Confirm Bind",
+  "bindAgreementPrefix": "By binding, you agree to our ",
+  "bindAgreementSuffix": "",
+  "bindPhoneSubtitle": "Please enter your phone number to continue.",
+  "bind": "Bind",
+  "close": "Close",
+  "design": "Design",
+  "interiorDesigner": "Minimalist interior designer. Coffee enthusiast.",
+  "routeNotFound": "Route not found",
+  "routeNotFoundDesc": "The requested page does not exist.",
+  "typeMessage": "Type a message...",
+  "alexTyping": "Alex is typing...",
+  "isTyping": "{name} is typing...",
+  "@isTyping": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "create": "Create",
+  "post": "Post",
+  "verified": "Verified",
+  "today": "Today",
+  "yesterday": "Yesterday",
+  "justNow": "just now",
+  "minutesAgo": "{minutes} minutes ago",
+  "@minutesAgo": {
+    "placeholders": {
+      "minutes": {}
+    }
+  },
+  "hoursAgo": "{hours} hours ago",
+  "@hoursAgo": {
+    "placeholders": {
+      "hours": {}
+    }
+  },
+  "daysAgo": "{days} days ago",
+  "@daysAgo": {
+    "placeholders": {
+      "days": {}
+    }
+  },
+  "weeksAgo": "{weeks} weeks ago",
+  "@weeksAgo": {
+    "placeholders": {
+      "weeks": {}
+    }
+  },
+  "searches": "{count} searches",
+  "@searches": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "posts": "{count} posts",
+  "@posts": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "statFollowing": "Following",
+  "statFollowers": "Followers",
+  "statLikes": "Likes & Collects",
+  "tagDesign": "Design",
+  "tagFemale": "female",
+  "tagAge": "28",
+  "editProfileSettings": "Edit Profile settings",
+  "english": "English",
+  "chinese": "中文",
+  "appBrand": "Yintu",
+  "recommendedFuzhou": "Fuzhou",
+  "recommended": "Recommended",
+  "subscriptions": "Subscriptions",
+  "oneTapLogin": "{phone} One-tap Login",
+  "@oneTapLogin": {
+    "placeholders": {
+      "phone": {}
+    }
+  },
+  "oneTapAgreement": "I have read and agree to the {userAgreement} and {privacyPolicy}. Unbound phone numbers will be auto-registered after verification.",
+  "@oneTapAgreement": {
+    "placeholders": {
+      "userAgreement": {},
+      "privacyPolicy": {}
+    }
+  },
+  "likesCount": "{count}",
+  "@likesCount": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "commentsCount": "{count}",
+  "@commentsCount": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "share": "Share",
+  "createNow": "Create Now",
+  "createPost": "Create",
+  "tagFunny": "Funny",
+  "tagTrending": "Trending",
+  "tagCyberpunk": "Cyberpunk",
+  "originalSound": "Original Sound",
+  "loginSubtitleYintu": "Discover the magical weave of sound and vision."
+}
